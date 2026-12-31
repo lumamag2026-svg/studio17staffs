@@ -46,14 +46,14 @@ Three offerings on the site:
 | Label on site      | Ratio | Price      | Source                        |
 |--------------------|-------|------------|-------------------------------|
 | Reformer Class     | 3:1   | £19.50/head| `pricing.single`              |
-| One to One         | 1:1   | £40/session| `pricing.privateOne`          |
+| One to One         | 1:1   | £45/session| `pricing.privateOne`          |
 | Two to One         | 2:1   | £50/session| `pricing.privateTwo`          |
 
 `pricing.fivePack` and `pricing.tenPack` are class-pack prices for the
 group Reformer Class.
 
-**Note on 1:1 price:** Emma raised it from £30 to £40 on 2026-11-03. If
-you see an older copy with £30, that's stale — £40 is correct.
+**Note on 1:1 price:** Emma raised it from £40 to £45 on 2026-12-31. If
+you see an older copy with £30 or £40, that's stale. £45 is correct.
 
 **FAQ mirror:** `src/pages/faq.astro` repeats the 1:1 and 1:2 prices in
 prose — update both when pricing changes.
